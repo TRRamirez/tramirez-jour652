@@ -1,0 +1,76 @@
+/* Main Story Headline */
+h1 {
+    text-align: center;
+}
+
+/* Author Byline */
+.byline {
+    text-align: center;
+}
+
+/* Chapter Headline */
+.chapter h2 {
+    max-width: 900px;
+    margin: 30px auto 15px auto;
+    text-align: left;
+}
+
+.chapter h2 {
+    text-align: left;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Story Photo */
+.story-photo {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Story Photo */
+.story-photo img {
+    display: block;
+    width: 75%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Photo Caption */
+.photo-caption {
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+.site-footer p {
+    margin-bottom: 0;
+}
+
+/* Main page layout */
+.container {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+/* Chapter Text */
+.chapter p {
+    font-size: 18px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
