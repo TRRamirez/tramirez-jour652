@@ -1,42 +1,64 @@
+/* HERO IMAGE & HEADLINE */
 .hero {
     position: relative;
     width: 100%;
-    height: 380px;
+    height: calc(100vh - 70px);
     overflow: hidden;
 }
 
-/* HERO IMAGE */
 .hero img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center bottom;
     display: block;
 }
 
+/* Dark transparent overlay */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.80),
+        rgba(0, 0, 0, 0.25) 55%,
+        rgba(0, 0, 0, 0.05)
+    );
+    z-index: 1;
+}
 
-
-
-
-
-
-
-
-/* HEADLINE OVERLAY */
+/* Headline positioned over image */
 .hero-text {
     position: absolute;
-    bottom: 50px;
-    left: 60px;
+    bottom: 8%;
+    left: 7%;
+    right: 7%;
+    max-width: 950px;
     color: white;
-    max-width: 700px;
     z-index: 2;
 }
 
-/* MAIN HEADLINE */
 .hero-text h1 {
-    font-family: 'Bebas Neue', sans-serif;
-    font-size: 64px;
-    line-height: 1.05;
-    margin: 10px 0;
-    color: white;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.08;
+    margin: 0;
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+    .hero {
+        height: calc(100svh - 60px);
+        min-height: 500px;
+    }
+
+    .hero-text {
+        left: 6%;
+        right: 6%;
+        bottom: 8%;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(2rem, 8vw, 3rem);
+    }
 }
